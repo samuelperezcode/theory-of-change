@@ -1,0 +1,39 @@
+{
+  "reason": "",
+  "people": ["Students"],
+  "assumptions": [{
+    "id":"1",
+    "description": "Assumption 1",
+    "certainty": "Moderately certain"
+  }],
+  "programmes": [
+    "Community outreach program",
+    "Educational workshops",
+    "Mentorship initiatives",
+    "Resource distribution network"
+  ],
+  "directOutcomes": [
+    {
+      "id": "1",
+      "title": "Increased community engagement",
+      "subOutcomes": [
+        { "id": "1-1", "text": "Higher participation rates in local events" },
+        { "id": "1-2", "text": "More volunteer sign-ups" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Improved access to resources",
+      "subOutcomes": [{ "id": "2-1", "text": "Better distribution channels" }]
+    }
+  ],
+  "indirectOutcomes": [
+    { "id": "1", "text": "Strengthened community networks" },
+    { "id": "2", "text": "Enhanced social cohesion" },
+    { "id": "3", "text": "Increased civic participation" }
+  ],
+  "ultimateImpact": [
+    { "id": "1", "text": "Thriving, resilient communities" },
+    { "id": "2", "text": "Sustainable social development" }
+  ]
+}

@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@theme inline {
+  /* Brand color */
+  --color-brand: #7e1e9b;
+
+  /* Border radius */
+  --radius: 0.5rem;
+  --radius-lg: 0.5rem;
+  --radius-md: calc(0.5rem - 2px);
+  --radius-sm: calc(0.5rem - 4px);
+
+  /* Semantic colors using CSS variables */
+  --color-border: 229 231 235;
+  --color-input: 229 231 235;
+  --color-ring: 126 30 155;
+  --color-background: 255 255 255;
+  --color-foreground: 17 24 39;
+
+  --color-primary: 126 30 155;
+  --color-primary-foreground: 255 255 255;
+
+  --color-secondary: 243 244 246;
+  --color-secondary-foreground: 17 24 39;
+
+  --color-destructive: 239 68 68;
+  --color-destructive-foreground: 255 255 255;
+
+  --color-muted: 243 244 246;
+  --color-muted-foreground: 107 114 128;
+
+  --color-accent: 243 244 246;
+  --color-accent-foreground: 17 24 39;
+
+  --color-popover: 255 255 255;
+  --color-popover-foreground: 17 24 39;
+
+  --color-card: 255 255 255;
+  --color-card-foreground: 17 24 39;
+}
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900;
+  }
+}
+
+/* Custom utility for invisible scrollbars */
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
